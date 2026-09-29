@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://niaefeup.pt/members" target="_blank">
+  <a href="https://niaefeup.pt/team" target="_blank">
     <img src="https://github.com/NIAEFEUP/.github/blob/main/profile/team.jpg?raw=true" alt="NIAEFEUP Team">
   </a>
 </p>
