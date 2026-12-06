@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://niaefeup.pt/team" target="_blank">
-    <img src="https://github.com/NIAEFEUP/.github/blob/main/profile/team.jpg?raw=true" alt="NIAEFEUP Team">
+  <a href="https://nifeup.com/team" target="_blank">
+    <img src="https://github.com/NIAEFEUP/.github/blob/main/profile/team.jpg?raw=true" alt="NIFEUP Team">
   </a>
 </p>
 
 ## Hello there! 👋
 
-NIAEFEUP is the student computing group at the Faculty of Engineering of the University of Porto. We believe that learning is best done by building real things, so we create and maintain open-source software used daily by thousands of students across the university.
+NIFEUP is the student computing group at the Faculty of Engineering of the University of Porto. We believe that learning is best done by building real things, so we create and maintain open-source software used daily by thousands of students across the university.
 
 Some of what we do:
 
